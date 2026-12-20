@@ -1,0 +1,396 @@
+# Japanese translation of Miraqceed Gated Download Links for Contact Form 7.
+# Copyright (C) 2026 Miraqceed
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Miraqceed Gated Download Links for Contact Form 7 0.3.5\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/miraqceed-gated-download-links\n"
+"Last-Translator: Miraqceed\n"
+"Language-Team: Japanese\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-30T07:42:20+00:00\n"
+"PO-Revision-Date: 2026-11-30 00:00+0000\n"
+"Language: ja\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: miraqceed-gated-download-links\n"
+
+#. Description of the plugin
+#: miraqceed-gated-download-links.php
+msgid "Send a time-limited download link to people who submit a Contact Form 7 form, and keep a record of each request."
+msgstr "Contact Form 7 のフォームを送ってくれた人に、期限つきのダウンロードリンクをメールで送ります。請求の記録も残します。"
+
+#. Author of the plugin
+#: miraqceed-gated-download-links.php
+msgid "Miraqceed"
+msgstr "Miraqceed"
+
+#: includes/Admin/MaterialsAdmin.php:51
+msgid "Document details"
+msgstr "資料の設定"
+
+#: includes/Admin/MaterialsAdmin.php:74
+msgid "The private folder looks protected from direct access."
+msgstr "ファイル置き場は、外から直接開けないように守られています。"
+
+#: includes/Admin/MaterialsAdmin.php:78
+msgid "Could not verify whether the private folder is protected (your server could not reach its own URL). Check your server configuration."
+msgstr "ファイル置き場が守られているか確かめられませんでした（サーバーが自分のアドレスを開けませんでした）。サーバーの設定を確かめてください。"
+
+#: includes/Admin/MaterialsAdmin.php:83
+msgid "File"
+msgstr "ファイル"
+
+#: includes/Admin/MaterialsAdmin.php:89
+msgid "Choosing a new file replaces the current one."
+msgstr "新しいファイルを選ぶと、今のファイルと入れ替わります。"
+
+#: includes/Admin/MaterialsAdmin.php:93
+msgid "Days the link stays valid"
+msgstr "リンクの有効日数"
+
+#: includes/Admin/MaterialsAdmin.php:221
+msgid "The file is too large for this server, so it was not uploaded. The previous file is still in use."
+msgstr "ファイルがこのサーバーの上限より大きいため、アップロードできませんでした。前のファイルをそのまま使います。"
+
+#: includes/Admin/MaterialsAdmin.php:223
+msgid "The file could not be uploaded. The previous file is still in use."
+msgstr "ファイルをアップロードできませんでした。前のファイルをそのまま使います。"
+
+#: includes/Admin/RequestsPage.php:23
+#: includes/Admin/RequestsPage.php:24
+#: includes/Admin/RequestsPage.php:50
+msgid "Requests"
+msgstr "請求の一覧"
+
+#: includes/Admin/RequestsPage.php:46
+#: includes/Admin/SettingsPage.php:58
+#: includes/Admin/SettingsPage.php:95
+msgid "You do not have permission to view this page."
+msgstr "このページを見る権限がありません。"
+
+#: includes/Admin/RequestsPage.php:66
+#: includes/Admin/RequestsTable.php:32
+#: includes/Core/Privacy.php:51
+msgid "Date"
+msgstr "日時"
+
+#: includes/Admin/RequestsPage.php:67
+#: includes/Admin/RequestsTable.php:33
+#: includes/Core/Materials.php:44
+#: includes/Core/Privacy.php:52
+msgid "Document"
+msgstr "資料"
+
+#: includes/Admin/RequestsPage.php:68
+#: includes/Admin/RequestsTable.php:34
+#: includes/Core/Privacy.php:53
+msgid "Company"
+msgstr "会社名"
+
+#: includes/Admin/RequestsPage.php:69
+#: includes/Admin/RequestsTable.php:35
+#: includes/Core/Privacy.php:54
+msgid "Name"
+msgstr "お名前"
+
+#: includes/Admin/RequestsPage.php:70
+#: includes/Admin/RequestsTable.php:36
+#: includes/Core/Privacy.php:55
+msgid "Email"
+msgstr "メールアドレス"
+
+#: includes/Admin/RequestsPage.php:71
+#: includes/Core/Privacy.php:56
+msgid "First download"
+msgstr "最初のダウンロード"
+
+#: includes/Admin/RequestsPage.php:72
+#: includes/Core/Privacy.php:57
+msgid "Downloads"
+msgstr "ダウンロード回数"
+
+#: includes/Admin/RequestsPage.php:110
+msgid "You do not have permission to export requests."
+msgstr "請求の一覧を書き出す権限がありません。"
+
+#: includes/Admin/RequestsTable.php:37
+#: templates/landing.php:23
+msgid "Download"
+msgstr "ダウンロード"
+
+#: includes/Admin/RequestsTable.php:67
+msgid "Not yet"
+msgstr "まだ"
+
+#: includes/Admin/RequestsTable.php:95
+msgid "Filter by document"
+msgstr "資料で絞り込む"
+
+#: includes/Admin/RequestsTable.php:96
+msgid "All documents"
+msgstr "すべての資料"
+
+#: includes/Admin/RequestsTable.php:101
+msgid "Filter"
+msgstr "絞り込む"
+
+#: includes/Admin/RequestsTable.php:105
+msgid "Export CSV"
+msgstr "CSV を書き出す"
+
+#: includes/Admin/SettingsPage.php:28
+#: includes/Admin/SettingsPage.php:29
+#: includes/Admin/SettingsPage.php:60
+msgid "Settings"
+msgstr "設定"
+
+#: includes/Admin/SettingsPage.php:65
+msgid "Days to keep request records"
+msgstr "請求の記録を残す日数"
+
+#: includes/Admin/SettingsPage.php:71
+msgid "Records older than this are deleted automatically once a day."
+msgstr "これより古い記録は、1 日に 1 回、自動で消します。"
+
+#: includes/Admin/SettingsPage.php:75
+msgid "Protection of the file folder"
+msgstr "ファイル置き場の保護"
+
+#. translators: ja: このプラグインについて
+#: includes/Admin/SettingsPage.php:78
+#: includes/Promo.php:21
+msgid "About this plugin"
+msgstr "このプラグインについて"
+
+#: includes/Admin/SettingsPage.php:119
+msgid "The file folder cannot be opened directly from the web. Files are only handed out through download links."
+msgstr "ファイル置き場は、外から直接開けません。ファイルはダウンロードリンクを通してだけ渡します。"
+
+#: includes/Admin/SettingsPage.php:126
+msgid "Could not verify whether the folder is protected (your server could not reach its own URL). Check your server configuration."
+msgstr "ファイル置き場が守られているか確かめられませんでした（サーバーが自分のアドレスを開けませんでした）。サーバーの設定を確かめてください。"
+
+#: includes/Admin/SettingsPage.php:129
+msgid "Example for nginx:"
+msgstr "nginx の設定例："
+
+#: includes/Core/FileStore.php:74
+msgid "This file type is not allowed."
+msgstr "この種類のファイルは使えません。"
+
+#: includes/Core/FileStore.php:77
+msgid "The file could not be saved."
+msgstr "ファイルを保存できませんでした。"
+
+#: includes/Core/Materials.php:43
+msgid "Documents"
+msgstr "資料"
+
+#: includes/Core/Materials.php:45
+msgid "Document Requests"
+msgstr "資料請求"
+
+#: includes/Core/Materials.php:46
+#: includes/Core/Materials.php:47
+msgid "Add New Document"
+msgstr "資料を追加"
+
+#: includes/Core/Materials.php:48
+msgid "Edit Document"
+msgstr "資料を編集"
+
+#: includes/Core/Materials.php:49
+msgid "All Documents"
+msgstr "すべての資料"
+
+#: includes/Core/Privacy.php:18
+#: includes/Core/Privacy.php:26
+#: includes/Core/Privacy.php:68
+#: includes/Core/Privacy.php:115
+msgid "Document requests"
+msgstr "資料の請求"
+
+#: includes/Core/Privacy.php:69
+msgid "Requests for downloadable documents made through a form on this site."
+msgstr "このサイトのフォームから届いた、資料の請求です。"
+
+#: includes/Core/Privacy.php:116
+msgid "Suggested text. Adapt it to how you use this plugin."
+msgstr "文の例です。お使いの形に合わせて直してください。"
+
+#. translators: %d: number of days
+#: includes/Core/Privacy.php:121
+#, php-format
+msgid "These records are deleted automatically after %d day. The retention period can be changed in the plugin settings."
+msgid_plural "These records are deleted automatically after %d days. The retention period can be changed in the plugin settings."
+msgstr[0] "この記録は %d 日たつと自動で消えます。残す日数は、プラグインの設定で変えられます。"
+
+#: includes/Integrations/ContactForm7.php:474
+#: includes/Integrations/ContactForm7.php:501
+msgid "Document download"
+msgstr "資料のダウンロード"
+
+#: includes/Integrations/ContactForm7.php:495
+msgid "Company field"
+msgstr "会社名の項目"
+
+#: includes/Integrations/ContactForm7.php:496
+msgid "Name field"
+msgstr "お名前の項目"
+
+#: includes/Integrations/ContactForm7.php:497
+msgid "Email field"
+msgstr "メールアドレスの項目"
+
+#: includes/Integrations/ContactForm7.php:508
+msgid "Mail (2) is off or does not contain [download_link]. Submitters will not receive the download link."
+msgstr "メール (2) がオフか、[download_link] が入っていません。このままでは、送った人にダウンロードリンクが届きません。"
+
+#: includes/Integrations/ContactForm7.php:529
+msgid "— None —"
+msgstr "— 選ばない —"
+
+#: includes/Integrations/ContactForm7.php:523
+msgid "Only administrators can choose a document."
+msgstr "資料を選べるのは管理者だけです。"
+
+#: templates/expired.php:15
+msgid "This download link has expired"
+msgstr "このダウンロードリンクは期限が切れました"
+
+#: templates/expired.php:20
+msgid "Request the document again"
+msgstr "もう一度、資料を請求する"
+
+#: templates/unavailable.php:15
+msgid "This document is not available"
+msgstr "この資料は今、受け取れません"
+
+#: templates/unavailable.php:16
+msgid "Please contact the site owner."
+msgstr "サイトの管理者にお問い合わせください。"
+
+#. translators: 1: date and time of the first download, 2: number of downloads
+#: includes/Admin/RequestsTable.php:71
+#, php-format
+msgid "%1$s (%2$d time)"
+msgid_plural "%1$s (%2$d times)"
+msgstr[0] "%1$s（%2$d 回）"
+
+#: includes/Admin/SettingsPage.php:138
+msgid "Check again"
+msgstr "もう一度確かめる"
+
+#: includes/Core/DownloadEndpoint.php:194
+msgid "Please press Download again."
+msgstr "もう一度［ダウンロード］を押してください。"
+
+#: includes/Admin/MaterialsAdmin.php:118
+msgid "Shortcode to paste on the page"
+msgstr "ページに貼るショートコード"
+
+#: includes/Admin/MaterialsAdmin.php:136
+msgid "Contact Form 7 is not active."
+msgstr "Contact Form 7 が有効になっていません。"
+
+#: includes/Admin/MaterialsAdmin.php:155
+msgid "No form sends documents yet. Turn it on in the form's Document download tab."
+msgstr "資料を送るフォームがまだありません。フォームの「資料のダウンロード」タブでオンにしてください。"
+
+#: includes/Integrations/ContactForm7.php:428
+#: includes/Plugin.php:94
+msgid "This document cannot be requested right now. Please reload the page."
+msgstr "この資料は今は請求できません。ページを読み込み直してください。"
+
+#: includes/Integrations/ContactForm7.php:502
+msgid "Send people who submit this form a time-limited download link for a document: the one set in the page's shortcode, or the default document below. Put [download_link] and [download_expires] in Mail (2)."
+msgstr "このフォームを送った人に、資料の期限つきダウンロードリンクを送ります。送る資料は、ページのショートコードで指定した資料か、下の「既定の資料」です。メール (2) に [download_link] と [download_expires] を入れてください。"
+
+#: includes/Integrations/ContactForm7.php:512
+msgid "Send documents"
+msgstr "資料を送る"
+
+#: includes/Integrations/ContactForm7.php:513
+msgid "Send documents from this form"
+msgstr "このフォームで資料を送る"
+
+#: includes/Integrations/ContactForm7.php:515
+msgid "Default document"
+msgstr "既定の資料"
+
+#: includes/Integrations/ContactForm7.php:517
+msgid "— None (only documents set on the page) —"
+msgstr "— 選ばない（ページで指定したときだけ送る）—"
+
+#: includes/Integrations/ContactForm7.php:536
+msgid "Mail tags: [document_title] [document_note] [document_page] work in Mail and Mail (2). [download_link] [download_expires] work in Mail (2) only."
+msgstr "メールタグ: [document_title] [document_note] [document_page] は、メールとメール (2) のどちらでも使えます。[download_link] [download_expires] はメール (2) だけで使えます。"
+
+#: includes/Admin/MaterialsAdmin.php:151
+msgid "This document can be requested only after it is published."
+msgstr "この資料は公開してから請求できるようになります。"
+
+#: includes/Integrations/ContactForm7.php:505
+msgid "This form does not send documents. The default document is ignored until you turn on \"Send documents from this form\"."
+msgstr "このフォームは資料を送りません。「このフォームで資料を送る」をオンにするまで、既定の資料は使われません。"
+
+#: includes/Admin/MaterialsAdmin.php:76
+msgid "Files in the private folder can be opened directly from the web. Ask your host to block access to uploads/gdlinks-private."
+msgstr "ファイル置き場のファイルが、外から直接開けてしまいます。サーバーの管理元に、uploads/gdlinks-private を開けないようにしてもらってください。"
+
+#: includes/Admin/SettingsPage.php:124
+msgid "The file folder can be opened from outside. Please change your server settings to block direct access to wp-content/uploads/gdlinks-private/."
+msgstr "ファイル置き場が外から開けてしまいます。サーバーの設定を変えて、wp-content/uploads/gdlinks-private/ を直接開けないようにしてください。"
+
+#: includes/Admin/MaterialsAdmin.php:97
+msgid "Thank-you page URL (optional)"
+msgstr "お礼ページのアドレス（任意）"
+
+#: includes/Admin/MaterialsAdmin.php:104
+msgid "Request-again page URL (optional)"
+msgstr "再請求ページのアドレス（任意）"
+
+#: includes/Core/Privacy.php:58
+msgid "Form page"
+msgstr "フォームのページ"
+
+#: includes/Core/Privacy.php:117
+msgid "When someone submits a form that offers a downloadable document, this site stores the date, the document requested, the company, name and email address entered, the other fields submitted with the form, the page the form was on, and when and how often the download link was used. The download link is stored only as a hash."
+msgstr "資料をダウンロードできるフォームが送られると、このサイトは次の内容を記録します。日時、請求された資料、入力された会社名・お名前・メールアドレス、フォームで一緒に送られたほかの項目、フォームがあったページ、ダウンロードリンクを使った日時と回数。ダウンロードリンクそのものは保存せず、ハッシュ値だけを保存します。"
+
+#: includes/Admin/MaterialsAdmin.php:100
+msgid "After sending the form, people go to this page. If empty, they stay on the same page."
+msgstr "送信後にこのページへ移ります。空なら移りません。"
+
+#: includes/Admin/MaterialsAdmin.php:111
+msgid "Text to insert in the mail (optional)"
+msgstr "メールに挿入する文章（任意）"
+
+#: includes/Admin/MaterialsAdmin.php:114
+msgid "Inserted where you write [document_note] in the Contact Form 7 mail."
+msgstr "Contact Form 7 のメールの本文に [document_note] と書いた所に入ります。"
+
+#: includes/Admin/MaterialsAdmin.php:107
+msgid "Where the \"Request the document again\" button on the expired-link page leads. If empty, it leads to the page where the form was filled in."
+msgstr "リンクの期限切れの画面に出す「もう一度、資料を請求する」ボタンの行き先です。空なら、フォームを送ったページへ案内します。"
+
+#. Plugin Name of the plugin
+#: miraqceed-gated-download-links.php
+#: includes/Core/Privacy.php:107
+msgid "Miraqceed Gated Download Links for Contact Form 7"
+msgstr "資料請求ダウンロード for Contact Form 7"
+
+#: includes/Plugin.php:68
+msgid "Miraqceed Gated Download Links for Contact Form 7 requires Contact Form 7. Please install and activate Contact Form 7."
+msgstr "資料請求ダウンロード for Contact Form 7 を使うには、Contact Form 7 が必要です。Contact Form 7 を入れて有効にしてください。"
+
+#: includes/Plugin.php:144
+msgid "Miraqceed Gated Download Links could not finish updating its data. Forms that send documents are paused until it does. It will try again on the next page load; details are in the PHP error log."
+msgstr "Miraqceed Gated Download Links のデータの移し替えが終わっていません。終わるまで、資料を送るフォームの送信を止めています。次にページを読み込んだときにもう一度試します。理由は PHP のエラーログにあります。"
+
+#: includes/Admin/SettingsPage.php:79
+msgid "This plugin is made by Miraqceed."
+msgstr "このプラグインはミラクシード株式会社が作りました。"

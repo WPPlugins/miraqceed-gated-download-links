@@ -1,0 +1,62 @@
+Miraqceed Gated Download Links for Contact Form 7 - changes before 0.3.5
+The changes in the current version are in readme.txt.
+
+== Changelog ==
+
+= 0.3.4 =
+* The plugin is now named "Miraqceed Gated Download Links for Contact Form 7". Its folder, main file and text domain are now `miraqceed-gated-download-links`. Documents, settings, shortcodes, sent links and request records are unchanged.
+* Requires WordPress 6.8 or later, which loads the bundled translations.
+
+= 0.3.3 =
+* Files are now received with the WordPress upload functions. On multisite, the site's upload size limit and storage quota now apply to documents.
+* The download pages load their style sheet the WordPress way; they look the same.
+* The note about the author's services above the requests list is removed. The About section on the Settings screen shows only the author's line and a link to the author's website.
+* Compatibility with version 0.2 is removed: links sent by 0.2 (`?gdl=`) and pages cached before 0.3.0 no longer work. Uninstalling no longer deletes data saved under the 0.2 names.
+* Database queries and the uninstaller were rewritten; nothing changes for you.
+
+= 0.3.2 =
+* The "Thank-you page URL", "Request-again page URL" and "Text to insert in the mail" fields on the document screen now have shorter labels marked "(optional)" and a short description. The two URL fields say what happens when they are left empty; "Text to insert in the mail" says it goes where you write `[document_note]` in the mail. "Text for the mail" is renamed "Text to insert in the mail".
+* When a document's "Request-again page URL" is empty, the "Request the document again" button on the expired-link page and the `[document_page]` mail-tag now lead to the page where the form was filled in (only while that page is published). Requests made before this version did not record the page, so their expired-link page shows no button unless the field is set.
+* Each request now records the page the form was on, in a new `page_id` column of the requests table. It is also in the `$request` passed to the `gdlinks_request_created` and `gdlinks_downloaded` hooks.
+* The personal data export and the suggested privacy policy text now include the page the form was on.
+
+= 0.3.1 =
+* The note above the requests list now says what it offers: reaching out to companies in the same industries as the ones that requested your documents. The two descriptions were reworded to match what each service does.
+* The links to the author's services are shown only to people whose language is set to Japanese. In other languages the note is not shown, and the About section on the Settings screen shows only the author's line and a link to the author's website.
+
+= 0.3.0 =
+* Internal names now use the prefix `gdlinks` (options, post meta, the post type, the database table, hooks and the scheduled job). Data from 0.2.0 is moved automatically on the first page load after the update; while it is being moved, forms that send documents are paused and ask visitors to reload the page.
+* The hooks are renamed: `gdlinks_request_created` and `gdlinks_downloaded`.
+* Files are now stored in `wp-content/uploads/gdlinks-private/`. Files in the old folder are moved there; if a file cannot be moved, it is still served from the old folder.
+* Download links now use `?gdlinks=`. Links sent before the update keep working until they expire.
+* Pages cached before the update keep sending the right document.
+* Uninstalling removes only this plugin's own data, under both the old and the new names.
+
+= 0.2.0 =
+* One form can now send many documents: each document has its own shortcode, shown on its edit screen, that picks the document the form sends.
+* New mail-tags `[document_title]`, `[document_note]` and `[document_page]`, and a "Text for the mail" field on each document.
+* New "Send documents from this form" switch and "Default document" on the form's "Document download" tab.
+* The dataLayer value `material_name` now comes from an HTML attribute, so a title stored with HTML entities (for example `&amp;`) is sent decoded (`&`); plain titles are unchanged.
+* English wording now says "Document" (Japanese is unchanged).
+* The page no longer prints window.gdlForms; the script reads the form's data attributes (pages cached before 0.2.0 still work).
+* The mail note keeps URLs and symbols as typed.
+
+= 0.1.0 =
+* First release.
+
+== Upgrade Notice ==
+
+= 0.3.3 =
+Back up your site first. File uploads, database queries and the download pages were reworked; everything works as before.
+
+= 0.3.2 =
+Back up your site first. A column is added to the requests table automatically on the first page load after the update.
+
+= 0.3.0 =
+Back up your site first. Internal names change and data is moved automatically. If you use the hooks, rename them to `gdlinks_request_created` and `gdlinks_downloaded`. If you block the file folder in your nginx settings, change the folder name to `gdlinks-private`.
+
+= 0.2.0 =
+One form can send many documents. Existing forms keep working; turn on "Send documents from this form" to use shortcodes.
+
+= 0.1.0 =
+First release.

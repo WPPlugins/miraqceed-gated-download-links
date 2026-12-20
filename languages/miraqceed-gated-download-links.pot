@@ -1,0 +1,395 @@
+# Copyright (C) 2026 Miraqceed
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Miraqceed Gated Download Links for Contact Form 7 0.3.5\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/miraqceed-gated-download-links\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-06T16:02:07+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: miraqceed-gated-download-links\n"
+
+#. Plugin Name of the plugin
+#: miraqceed-gated-download-links.php
+#: includes/Core/Privacy.php:107
+msgid "Miraqceed Gated Download Links for Contact Form 7"
+msgstr ""
+
+#. Description of the plugin
+#: miraqceed-gated-download-links.php
+msgid "Send a time-limited download link to people who submit a Contact Form 7 form, and keep a record of each request."
+msgstr ""
+
+#. Author of the plugin
+#: miraqceed-gated-download-links.php
+msgid "Miraqceed"
+msgstr ""
+
+#: includes/Admin/MaterialsAdmin.php:51
+msgid "Document details"
+msgstr ""
+
+#: includes/Admin/MaterialsAdmin.php:74
+msgid "The private folder looks protected from direct access."
+msgstr ""
+
+#: includes/Admin/MaterialsAdmin.php:76
+msgid "Files in the private folder can be opened directly from the web. Ask your host to block access to uploads/gdlinks-private."
+msgstr ""
+
+#: includes/Admin/MaterialsAdmin.php:78
+msgid "Could not verify whether the private folder is protected (your server could not reach its own URL). Check your server configuration."
+msgstr ""
+
+#: includes/Admin/MaterialsAdmin.php:83
+msgid "File"
+msgstr ""
+
+#: includes/Admin/MaterialsAdmin.php:89
+msgid "Choosing a new file replaces the current one."
+msgstr ""
+
+#: includes/Admin/MaterialsAdmin.php:93
+msgid "Days the link stays valid"
+msgstr ""
+
+#: includes/Admin/MaterialsAdmin.php:97
+msgid "Thank-you page URL (optional)"
+msgstr ""
+
+#: includes/Admin/MaterialsAdmin.php:100
+msgid "After sending the form, people go to this page. If empty, they stay on the same page."
+msgstr ""
+
+#: includes/Admin/MaterialsAdmin.php:104
+msgid "Request-again page URL (optional)"
+msgstr ""
+
+#: includes/Admin/MaterialsAdmin.php:107
+msgid "Where the \"Request the document again\" button on the expired-link page leads. If empty, it leads to the page where the form was filled in."
+msgstr ""
+
+#: includes/Admin/MaterialsAdmin.php:111
+msgid "Text to insert in the mail (optional)"
+msgstr ""
+
+#: includes/Admin/MaterialsAdmin.php:114
+msgid "Inserted where you write [document_note] in the Contact Form 7 mail."
+msgstr ""
+
+#: includes/Admin/MaterialsAdmin.php:118
+msgid "Shortcode to paste on the page"
+msgstr ""
+
+#: includes/Admin/MaterialsAdmin.php:136
+msgid "Contact Form 7 is not active."
+msgstr ""
+
+#: includes/Admin/MaterialsAdmin.php:151
+msgid "This document can be requested only after it is published."
+msgstr ""
+
+#: includes/Admin/MaterialsAdmin.php:155
+msgid "No form sends documents yet. Turn it on in the form's Document download tab."
+msgstr ""
+
+#: includes/Admin/MaterialsAdmin.php:221
+msgid "The file is too large for this server, so it was not uploaded. The previous file is still in use."
+msgstr ""
+
+#: includes/Admin/MaterialsAdmin.php:223
+msgid "The file could not be uploaded. The previous file is still in use."
+msgstr ""
+
+#: includes/Admin/RequestsPage.php:23
+#: includes/Admin/RequestsPage.php:24
+#: includes/Admin/RequestsPage.php:50
+msgid "Requests"
+msgstr ""
+
+#: includes/Admin/RequestsPage.php:46
+#: includes/Admin/SettingsPage.php:58
+#: includes/Admin/SettingsPage.php:95
+msgid "You do not have permission to view this page."
+msgstr ""
+
+#: includes/Admin/RequestsPage.php:66
+#: includes/Admin/RequestsTable.php:32
+#: includes/Core/Privacy.php:51
+msgid "Date"
+msgstr ""
+
+#: includes/Admin/RequestsPage.php:67
+#: includes/Admin/RequestsTable.php:33
+#: includes/Core/Materials.php:44
+#: includes/Core/Privacy.php:52
+msgid "Document"
+msgstr ""
+
+#: includes/Admin/RequestsPage.php:68
+#: includes/Admin/RequestsTable.php:34
+#: includes/Core/Privacy.php:53
+msgid "Company"
+msgstr ""
+
+#: includes/Admin/RequestsPage.php:69
+#: includes/Admin/RequestsTable.php:35
+#: includes/Core/Privacy.php:54
+msgid "Name"
+msgstr ""
+
+#: includes/Admin/RequestsPage.php:70
+#: includes/Admin/RequestsTable.php:36
+#: includes/Core/Privacy.php:55
+msgid "Email"
+msgstr ""
+
+#: includes/Admin/RequestsPage.php:71
+#: includes/Core/Privacy.php:56
+msgid "First download"
+msgstr ""
+
+#: includes/Admin/RequestsPage.php:72
+#: includes/Core/Privacy.php:57
+msgid "Downloads"
+msgstr ""
+
+#: includes/Admin/RequestsPage.php:110
+msgid "You do not have permission to export requests."
+msgstr ""
+
+#: includes/Admin/RequestsTable.php:37
+#: templates/landing.php:23
+msgid "Download"
+msgstr ""
+
+#: includes/Admin/RequestsTable.php:67
+msgid "Not yet"
+msgstr ""
+
+#. translators: 1: date and time of the first download, 2: number of downloads
+#: includes/Admin/RequestsTable.php:71
+#, php-format
+msgid "%1$s (%2$d time)"
+msgid_plural "%1$s (%2$d times)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Admin/RequestsTable.php:95
+msgid "Filter by document"
+msgstr ""
+
+#: includes/Admin/RequestsTable.php:96
+msgid "All documents"
+msgstr ""
+
+#: includes/Admin/RequestsTable.php:101
+msgid "Filter"
+msgstr ""
+
+#: includes/Admin/RequestsTable.php:105
+msgid "Export CSV"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:28
+#: includes/Admin/SettingsPage.php:29
+#: includes/Admin/SettingsPage.php:60
+msgid "Settings"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:65
+msgid "Days to keep request records"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:71
+msgid "Records older than this are deleted automatically once a day."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:75
+msgid "Protection of the file folder"
+msgstr ""
+
+#. translators: ja: このプラグインについて
+#: includes/Admin/SettingsPage.php:78
+#: includes/Promo.php:21
+msgid "About this plugin"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:79
+msgid "This plugin is made by Miraqceed."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:119
+msgid "The file folder cannot be opened directly from the web. Files are only handed out through download links."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:124
+msgid "The file folder can be opened from outside. Please change your server settings to block direct access to wp-content/uploads/gdlinks-private/."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:126
+msgid "Could not verify whether the folder is protected (your server could not reach its own URL). Check your server configuration."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:129
+msgid "Example for nginx:"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:138
+msgid "Check again"
+msgstr ""
+
+#: includes/Core/DownloadEndpoint.php:194
+msgid "Please press Download again."
+msgstr ""
+
+#: includes/Core/FileStore.php:74
+msgid "This file type is not allowed."
+msgstr ""
+
+#: includes/Core/FileStore.php:77
+msgid "The file could not be saved."
+msgstr ""
+
+#: includes/Core/Materials.php:43
+msgid "Documents"
+msgstr ""
+
+#: includes/Core/Materials.php:45
+msgid "Document Requests"
+msgstr ""
+
+#: includes/Core/Materials.php:46
+#: includes/Core/Materials.php:47
+msgid "Add New Document"
+msgstr ""
+
+#: includes/Core/Materials.php:48
+msgid "Edit Document"
+msgstr ""
+
+#: includes/Core/Materials.php:49
+msgid "All Documents"
+msgstr ""
+
+#: includes/Core/Privacy.php:18
+#: includes/Core/Privacy.php:26
+#: includes/Core/Privacy.php:68
+#: includes/Core/Privacy.php:115
+msgid "Document requests"
+msgstr ""
+
+#: includes/Core/Privacy.php:58
+msgid "Form page"
+msgstr ""
+
+#: includes/Core/Privacy.php:69
+msgid "Requests for downloadable documents made through a form on this site."
+msgstr ""
+
+#: includes/Core/Privacy.php:116
+msgid "Suggested text. Adapt it to how you use this plugin."
+msgstr ""
+
+#: includes/Core/Privacy.php:117
+msgid "When someone submits a form that offers a downloadable document, this site stores the date, the document requested, the company, name and email address entered, the other fields submitted with the form, the page the form was on, and when and how often the download link was used. The download link is stored only as a hash."
+msgstr ""
+
+#. translators: %d: number of days
+#: includes/Core/Privacy.php:121
+#, php-format
+msgid "These records are deleted automatically after %d day. The retention period can be changed in the plugin settings."
+msgid_plural "These records are deleted automatically after %d days. The retention period can be changed in the plugin settings."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Integrations/ContactForm7.php:428
+#: includes/Plugin.php:94
+msgid "This document cannot be requested right now. Please reload the page."
+msgstr ""
+
+#: includes/Integrations/ContactForm7.php:474
+#: includes/Integrations/ContactForm7.php:501
+msgid "Document download"
+msgstr ""
+
+#: includes/Integrations/ContactForm7.php:495
+msgid "Company field"
+msgstr ""
+
+#: includes/Integrations/ContactForm7.php:496
+msgid "Name field"
+msgstr ""
+
+#: includes/Integrations/ContactForm7.php:497
+msgid "Email field"
+msgstr ""
+
+#: includes/Integrations/ContactForm7.php:502
+msgid "Send people who submit this form a time-limited download link for a document: the one set in the page's shortcode, or the default document below. Put [download_link] and [download_expires] in Mail (2)."
+msgstr ""
+
+#: includes/Integrations/ContactForm7.php:505
+msgid "This form does not send documents. The default document is ignored until you turn on \"Send documents from this form\"."
+msgstr ""
+
+#: includes/Integrations/ContactForm7.php:508
+msgid "Mail (2) is off or does not contain [download_link]. Submitters will not receive the download link."
+msgstr ""
+
+#: includes/Integrations/ContactForm7.php:512
+msgid "Send documents"
+msgstr ""
+
+#: includes/Integrations/ContactForm7.php:513
+msgid "Send documents from this form"
+msgstr ""
+
+#: includes/Integrations/ContactForm7.php:515
+msgid "Default document"
+msgstr ""
+
+#: includes/Integrations/ContactForm7.php:517
+msgid "— None (only documents set on the page) —"
+msgstr ""
+
+#: includes/Integrations/ContactForm7.php:523
+msgid "Only administrators can choose a document."
+msgstr ""
+
+#: includes/Integrations/ContactForm7.php:529
+msgid "— None —"
+msgstr ""
+
+#: includes/Integrations/ContactForm7.php:536
+msgid "Mail tags: [document_title] [document_note] [document_page] work in Mail and Mail (2). [download_link] [download_expires] work in Mail (2) only."
+msgstr ""
+
+#: includes/Plugin.php:68
+msgid "Miraqceed Gated Download Links for Contact Form 7 requires Contact Form 7. Please install and activate Contact Form 7."
+msgstr ""
+
+#: includes/Plugin.php:144
+msgid "Miraqceed Gated Download Links could not finish updating its data. Forms that send documents are paused until it does. It will try again on the next page load; details are in the PHP error log."
+msgstr ""
+
+#: templates/expired.php:15
+msgid "This download link has expired"
+msgstr ""
+
+#: templates/expired.php:20
+msgid "Request the document again"
+msgstr ""
+
+#: templates/unavailable.php:15
+msgid "This document is not available"
+msgstr ""
+
+#: templates/unavailable.php:16
+msgid "Please contact the site owner."
+msgstr ""
